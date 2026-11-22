@@ -15,6 +15,10 @@ jobs:
       - uses: actions/checkout@v2
       - name: Check README tree alignment
         run: ./scripts/readme-tree.sh --check
+      - name: Install Python
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends python3
       - name: Test Git identities
         run: python3 -m unittest discover -s tests -v
       - run: ./install.sh

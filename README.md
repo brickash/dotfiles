@@ -110,6 +110,7 @@ macOS 重装后可手动恢复已纳管的系统偏好（当前为 Dock 靠左�
 | [Yazi](docs/guides/yazi.md) | 文件管理器配置、快捷键和部署 |
 | [Atuin](docs/guides/atuin.md) | 历史搜索、同步设置和维护 |
 | [tmux](docs/guides/tmux.md) | 会话、快捷键、插件及恢复风险 |
+| Herdr | `home/private_dot_config/herdr/config.toml` → `~/.config/herdr/config.toml`；先用 `chezmoi diff ~/.config/herdr/config.toml` 预览 |
 | [bat 与 btop](docs/guides/bat-btop.md) | 终端文件查看与系统监控 |
 | [Shell 与 Starship](docs/guides/shell.md) | Zsh 初始化、插件管理、依赖和风险 |
 | [Karabiner-Elements](docs/guides/karabiner.md) | 按键规则、来源、部署和验证 |
@@ -118,6 +119,8 @@ macOS 重装后可手动恢复已纳管的系统偏好（当前为 Dock 靠左�
 ## 参考项目
 
 Git 和 delta 配置参考 [signalridge/dotfiles](https://github.com/signalridge/dotfiles)；上游基线、本地差异和更新流程见 [Git 与 delta 指南](docs/guides/git.md)。不整体部署参考项目，也不自动同步其更新。
+
+Herdr 配置原样取自 [signalridge/dotfiles@`4e28b83`](https://github.com/signalridge/dotfiles/blob/4e28b83/private_dot_config/herdr/config.toml)。只纳管配置文件，不安装其中引用的插件或 `herdr-magpie-status` 脚本。
 
 ## License
 

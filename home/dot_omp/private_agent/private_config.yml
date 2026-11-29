@@ -11,3 +11,6 @@ dev:
 defaultThinkingLevel: auto
 startup:
   checkUpdate: false
+skills:
+  ignoredSkills:
+    - rex

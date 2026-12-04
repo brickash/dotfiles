@@ -1,5 +1,6 @@
 Include ~/.ssh/config.d/cnsso
 Include ~/.ssh/config.d/aiop
+Include ~/.ssh/config.d/litu
 
 Host km-pc-litu
   HostName 192.168.2.168

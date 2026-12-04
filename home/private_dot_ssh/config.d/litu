@@ -1,0 +1,88 @@
+Host litu-*
+    IdentityFile ~/.ssh/server_litu
+    IdentitiesOnly yes
+
+# Web console: https://192.168.2.55:8006/
+Host litu-55
+    HostName 192.168.2.55
+    User root
+
+# Web console: https://192.168.2.56:8006/
+Host litu-56
+    HostName 192.168.2.56
+    User root
+
+Host litu-253
+    HostName 192.168.2.253
+    Port 22
+    User ltgk
+
+# NetBird routing
+Host litu-15
+    HostName 192.168.2.15
+    User ubuntu
+
+# NetBird routing
+Host litu-16
+    HostName 192.168.2.16
+    User ubuntu
+
+# 气象服务
+Host litu-60
+    HostName 192.168.2.60
+    User ubuntu
+
+# Gitea
+Host litu-61
+    HostName 192.168.2.61
+    Port 2222
+    User ubuntu
+
+# TokenHub
+Host litu-62
+    HostName 192.168.2.62
+    User ubuntu
+
+# 物联网平台
+Host litu-65
+    HostName 192.168.2.65
+    User ubuntu
+
+# 大数据中台
+Host litu-66
+    HostName 192.168.2.66
+    User ubuntu
+
+# 福州鼓楼区 AI+ 智慧海洋开发环境
+Host litu-67
+    HostName 192.168.2.67
+    User ubuntu
+
+Host litu-68
+    HostName 192.168.2.68
+
+Host litu-69
+    HostName 192.168.2.69
+    User ubuntu
+
+# 渔港项目开发环境
+Host litu-70
+    HostName 192.168.2.70
+    User ubuntu
+
+Host litu-71
+    HostName 192.168.2.71
+    User ubuntu
+
+Host litu-72
+    HostName 192.168.2.72
+    User ubuntu
+
+Host litu-73
+    HostName 192.168.2.73
+    User ubuntu
+
+# 前端 Act Runner
+Host litu-132
+    HostName 192.168.2.132
+    User ubuntu

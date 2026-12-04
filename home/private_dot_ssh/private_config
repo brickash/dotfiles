@@ -1,0 +1,14 @@
+Include ~/.ssh/config.d/cnsso
+Include ~/.ssh/config.d/aiop
+
+Host km-pc-litu
+  HostName 192.168.2.168
+  User brickash
+  IdentityFile ~/.ssh/server_litu
+  IdentitiesOnly yes
+
+Host km-pc
+  HostName 100.64.1.168
+  User brickash
+  IdentityFile ~/.ssh/server_litu
+  IdentitiesOnly yes

@@ -1,0 +1,22 @@
+Host aiop-*
+    User root
+    IdentityFile ~/.ssh/main
+    IdentitiesOnly yes
+
+Host aiop-72
+    HostName 10.16.41.72
+
+Host aiop-73
+    HostName 10.16.41.73
+
+Host aiop-74
+    HostName 10.16.41.74
+
+Host aiop-75
+    HostName 10.16.41.75
+
+Host aiop-76
+    HostName 10.16.41.76
+
+Host aiop-77
+    HostName 10.16.41.77

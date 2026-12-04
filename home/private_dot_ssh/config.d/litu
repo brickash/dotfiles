@@ -60,6 +60,7 @@ Host litu-67
 
 Host litu-68
     HostName 192.168.2.68
+    User ubuntu
 
 Host litu-69
     HostName 192.168.2.69
